@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  #tab {
+    background-color: aliceblue;
+    padding: 10px;
+  }
+  button {
+    background-color: lightgrey;
+    font-size: 20px;
+    width: 33%;
+    height: 60px;
+    border: none;
+    cursor: pointer;
+  }
+  #content {
+    padding: 20px;
+    margin-top: 10px;
+    font-size: 20px;
+  }
+</style>
+
+<script>
+  function showAbout() {
+    document.getElementById("content").innerHTML = `
+      <h1>Fun Learning Videos</h1>
+      <p>This website has fun learning videos about Math and Science. Learning becomes easier when it is visual and fun.</p>
+    `;
+  }
+
+  function showMath() {
+    document.getElementById("content").innerHTML = `
+      <h1>Want to learn Math?</h1>
+      <p>Math is everywhere around us. These videos will help you understand how math is used in real life.</p>
+      <iframe width="320" height="245" src="https://www.youtube.com/embed/dpv06SFHtRg"></iframe>
+    `;
+  }
+
+  function showScience() {
+    document.getElementById("content").innerHTML = `
+      <h1>Exciting Science Videos</h1>
+      <p>These videos will make you love science and build curiosity.</p>
+      <iframe width="320" height="245" src="https://www.youtube.com/embed/aQLLpkUkgOk"></iframe>
+    `;
+  }
+</script>
+</head>
+
+<body onload="showAbout()">
+
+<div id="tab">
+  <button onclick="showAbout()">About</button>
+  <button onclick="showMath()">Math</button>
+  <button onclick="showScience()">Science</button>
+</div>
+
+<div id="content"></div>
+
+</body>
+</html>

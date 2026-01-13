@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fun Learning Videos</title>
+
+    <style>
+        #tab {
+            background-color: aliceblue;
+            height: 60px;
+            padding: 20px;
+            margin: 10px;
+        }
+
+        button {
+            background-color: lightgrey;
+            color: black;
+            float: left;
+            border: none;
+            cursor: pointer;
+            font-size: 20px;
+            width: 33.33%;
+            height: 60px;
+        }
+
+        #about, #submath, #subsci {
+            width: auto;
+            text-align: center;
+            background-color: lightsalmon;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        iframe {
+            float: left;
+            margin: 10px;
+            width: 320px;
+            height: 245px;
+        }
+
+        .head {
+            background-color: lightgreen;
+            padding: 25px;
+        }
+
+        .vid1 {
+            background-color: aqua;
+            padding: 10px;
+            margin: 10px;
+            height: 270px;
+        }
+
+        .vid2 {
+            background-color: bisque;
+            padding: 10px;
+            margin: 10px;
+            height: 270px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        img {
+            width: 420px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="tab">
+    <button onclick="show('about')">About</button>
+    <button onclick="show('submath')">Math</button>
+    <button onclick="show('subsci')">Science</button>
+</div>
+
+<div id="about">
+    <h1>Fun Learning Videos</h1>
+    <p>
+        This website has fun learning videos about Math and Science.
+        These videos make learning exciting for kids.
+    </p>
+</div>
+
+<div id="submath">
+    <div class="head">
+        <h1>Want to learn Math?</h1>
+        <p>Math is everywhere around us. Watch these fun videos to learn.</p>
+    </div>
+
+    <div class="vid1">
+        <iframe src="https://www.youtube.com/embed/dpv06SFHtRg"></iframe>
+        <p>Math is used in cooking, nature, and even space science.</p>
+    </div>
+
+    <div class="vid2">
+        <iframe src="https://www.youtube.com/embed/QEzlsjAqADA"></iframe>
+        <p>Honeybees use geometry to build perfect beehives.</p>
+    </div>
+</div>
+
+<div id="subsci">
+    <div class="head">
+        <h1>Exciting Science Videos</h1>
+        <p>Learn science with exciting and curious videos.</p>
+    </div>
+
+    <div class="vid1">
+        <iframe src="https://www.youtube.com/embed/aQLLpkUkgOk"></iframe>
+        <p>Scientists capture the first image of a black hole.</p>
+    </div>
+
+    <div class="vid2">
+        <iframe src="https://www.youtube.com/embed/S3ksC_8jGuc"></iframe>
+        <p>Scientifically impossible places on Earth.</p>
+    </div>
+</div>
+
+<script>
+    document.getElementById("submath").style.display = "none";
+    document.getElementById("subsci").style.display = "none";
+    document.getElementById("about").style.display = "block";
+
+    function show(pagename) {
+        document.getElementById("about").style.display = "none";
+        document.getElementById("submath").style.display = "none";
+        document.getElementById("subsci").style.display = "none";
+        document.getElementById(pagename).style.display = "block";
+    }
+</script>
+
+</body>
+</html>
